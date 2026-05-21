@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<title>Chetan Pokhrel — IT Support Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light only;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  background: #f8f8f7 !important;
+  color: #1a1a18 !important;
+}
+
+body {
+  background: #f8f8f7 !important;
+  color: #1a1a18 !important;
+  font-family: 'Sora', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  forced-color-adjust: none;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Force every element to respect light mode */
+*, *::before, *::after {
+  forced-color-adjust: none;
+}
+
+/* ── VARIABLES ── */
+:root {
+  --white: #ffffff;
+  --bg: #f8f8f7;
+  --surface: #f0efed;
+  --border: #e2e0dc;
+  --border-strong: #c8c5bf;
+  --text: #1a1a18;
+  --text-mid: #4a4a46;
+  --text-muted: #8a8880;
+  --blue: #2563a8;
+  --blue-light: #ddeaf8;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  background: #f8f8f7 !important;
+  border-bottom: 1px solid #e2e0dc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3rem;
+  height: 56px;
+}
+
+.nav-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #1a1a18 !important;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #8a8880 !important;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: #2563a8 !important; }
+
+/* ── HERO ── */
+.hero {
+  padding: 100px 3rem 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #2563a8 !important;
+  background: #ddeaf8 !important;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2px;
+  margin-bottom: 1.75rem;
+}
+
+.hero-name {
+  font-family: 'Crimson Pro', serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: #1a1a18 !important;
+  margin-bottom: 0;
+}
+
+.hero-name strong { font-weight: 600; }
+
+.hero-body {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid #e2e0dc;
+}
+
+.hero-desc {
+  font-size: 0.975rem;
+  color: #4a4a46 !important;
+  line-height: 1.85;
+  font-weight: 300;
+  max-width: 52ch;
+}
+
+.hero-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.info-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.info-label {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8880 !important;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.info-label svg { flex-shrink: 0; }
+
+.info-val {
+  font-size: 0.875rem;
+  color: #1a1a18 !important;
+  font-weight: 400;
+  padding-left: 1.3rem;
+}
+
+/* ── SKILLS BAR ── */
+.skills-bar {
+  background: #ffffff !important;
+  border-top: 1px solid #e2e0dc;
+  border-bottom: 1px solid #e2e0dc;
+  padding: 2.5rem 3rem;
+}
+
+.skills-bar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skills-bar-label {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a8880 !important;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-pill {
+  font-size: 0.775rem;
+  font-weight: 400;
+  color: #4a4a46 !important;
+  background: #f0efed !important;
+  border: 1px solid #e2e0dc;
+  padding: 0.4rem 0.9rem;
+  border-radius: 100px;
+  transition: all 0.15s;
+  cursor: default;
+}
+
+.skill-pill:hover {
+  background: #1a1a18 !important;
+  color: #ffffff !important;
+  border-color: #1a1a18;
+}
+
+/* ── SECTION WRAPPER ── */
+.section-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 3rem;
+}
+
+.section-wrap + .section-wrap,
+.border-top { border-top: 1px solid #e2e0dc; }
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.section-num {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #2563a8 !important;
+  background: #ddeaf8 !important;
+  padding: 0.25rem 0.6rem;
+  border-radius: 2px;
+}
+
+.section-title {
+  font-family: 'Crimson Pro', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #1a1a18 !important;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.section-title svg { color: #8a8880; }
+
+/* ── FEATURED PROJECT ── */
+.featured-project {
+  background: #ffffff !important;
+  border: 1px solid #e2e0dc;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.featured-header {
+  background: #1a1a18 !important;
+  padding: 2rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.featured-badge {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4a4a46 !important;
+  background: #f0efed !important;
+  padding: 0.3rem 0.75rem;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.featured-title {
+  font-family: 'Crimson Pro', serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  color: #ffffff !important;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.featured-sub {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5) !important;
+  font-weight: 300;
+}
+
+.featured-body {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+}
+
+.featured-desc {
+  padding: 2.5rem;
+  border-right: 1px solid #e2e0dc;
+}
+
+.featured-desc p {
+  font-size: 0.875rem;
+  color: #4a4a46 !important;
+  line-height: 1.85;
+  margin-bottom: 1.25rem;
+}
+.featured-desc p:last-of-type { margin-bottom: 0; }
+
+.featured-highlights {
+  padding: 2.5rem;
+  background: #f8f8f7 !important;
+}
+
+.highlights-label {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8880 !important;
+  margin-bottom: 1.25rem;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 0.82rem;
+  color: #4a4a46 !important;
+  line-height: 1.6;
+}
+
+.highlight-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2563a8 !important;
+  flex-shrink: 0;
+  margin-top: 0.42em;
+}
+
+.featured-tags {
+  padding: 1.25rem 2.5rem;
+  border-top: 1px solid #e2e0dc;
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  background: #f8f8f7 !important;
+}
+
+.f-tag {
+  font-size: 0.67rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2563a8 !important;
+  background: #ddeaf8 !important;
+  padding: 0.25rem 0.65rem;
+  border-radius: 2px;
+}
+
+/* ── SIDE PROJECTS ── */
+.side-projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: #e2e0dc;
+  border: 1px solid #e2e0dc;
+  border-radius: 6px;
+  margin-top: 1.25rem;
+  overflow: hidden;
+}
+
+.side-card {
+  background: #ffffff !important;
+  padding: 2rem;
+  transition: background 0.15s;
+}
+
+.side-card:hover { background: #f8f8f7 !important; }
+
+.side-num {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8880 !important;
+  margin-bottom: 0.75rem;
+}
+
+.side-title {
+  font-family: 'Crimson Pro', serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1a1a18 !important;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.side-desc {
+  font-size: 0.82rem;
+  color: #8a8880 !important;
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+
+.side-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.s-tag {
+  font-size: 0.65rem;
+  font-weight: 400;
+  color: #8a8880 !important;
+  background: #f0efed !important;
+  border: 1px solid #e2e0dc;
+  padding: 0.2rem 0.55rem;
+  border-radius: 100px;
+}
+
+/* ── EXPERIENCE ── */
+.exp-list { display: flex; flex-direction: column; }
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 3rem;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid #e2e0dc;
+}
+.exp-row:first-child { border-top: 1px solid #e2e0dc; }
+
+.exp-company {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1a1a18 !important;
+  margin-bottom: 0.3rem;
+}
+
+.exp-loc {
+  font-size: 0.75rem;
+  color: #8a8880 !important;
+  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.exp-date {
+  font-size: 0.72rem;
+  color: #2563a8 !important;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.exp-role {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a8880 !important;
+  margin-bottom: 1rem;
+}
+
+.exp-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.exp-points li {
+  font-size: 0.85rem;
+  color: #4a4a46 !important;
+  line-height: 1.7;
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.exp-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #e2e0dc;
+}
+
+/* ── EDUCATION ── */
+.edu-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e0dc;
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+.edu-left {
+  padding: 2.5rem;
+  border-right: 1px solid #e2e0dc;
+}
+
+.edu-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #2563a8 !important;
+  background: #ddeaf8 !important;
+  padding: 0.25rem 0.65rem;
+  border-radius: 2px;
+  margin-bottom: 1.25rem;
+}
+
+.edu-school {
+  font-family: 'Crimson Pro', serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1a1a18 !important;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.edu-degree {
+  font-size: 0.85rem;
+  color: #4a4a46 !important;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.edu-date {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #2563a8 !important;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.edu-right {
+  padding: 2.5rem;
+  background: #f8f8f7 !important;
+}
+
+.edu-note {
+  font-size: 0.85rem;
+  color: #4a4a46 !important;
+  line-height: 1.85;
+}
+
+/* ── CONTACT ── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: #e2e0dc;
+  border: 1px solid #e2e0dc;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.contact-left {
+  background: #1a1a18 !important;
+  padding: 3rem;
+}
+
+.contact-headline {
+  font-family: 'Crimson Pro', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ffffff !important;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.contact-sub {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5) !important;
+  line-height: 1.85;
+  max-width: 34ch;
+}
+
+.contact-right {
+  background: #ffffff !important;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.c-row { display: flex; flex-direction: column; gap: 0.3rem; }
+
+.c-label {
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8880 !important;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.c-val {
+  font-size: 0.9rem;
+  color: #1a1a18 !important;
+  padding-left: 1.3rem;
+}
+
+.c-val a {
+  color: #2563a8 !important;
+  text-decoration: none;
+}
+.c-val a:hover { text-decoration: underline; }
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid #e2e0dc;
+  padding: 1.5rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  background: #f8f8f7 !important;
+}
+
+footer p {
+  font-size: 0.72rem;
+  color: #8a8880 !important;
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero-tag  { animation: fadeUp 0.4s ease both; }
+.hero-name { animation: fadeUp 0.4s 0.07s ease both; }
+.hero-body { animation: fadeUp 0.4s 0.14s ease both; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 860px) {
+  nav { padding: 0 1.5rem; }
+  .nav-links { gap: 1rem; }
+  .nav-links a { font-size: 0.7rem; }
+  .hero { padding: 80px 1.5rem 3rem; }
+  .hero-body { grid-template-columns: 1fr; gap: 2.5rem; }
+  .skills-bar { padding: 2rem 1.5rem; }
+  .section-wrap { padding: 3.5rem 1.5rem; }
+  .featured-body { grid-template-columns: 1fr; }
+  .featured-desc { border-right: none; border-bottom: 1px solid #e2e0dc; }
+  .side-projects { grid-template-columns: 1fr; }
+  .exp-row { grid-template-columns: 1fr; gap: 1rem; }
+  .edu-card { grid-template-columns: 1fr; }
+  .edu-left { border-right: none; border-bottom: 1px solid #e2e0dc; }
+  .contact-grid { grid-template-columns: 1fr; }
+  footer { flex-direction: column; gap: 0.25rem; padding: 1.25rem 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-name">Chetan Pokhrel</span>
+  <ul class="nav-links">
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+    IT Support &amp; Desktop Support Specialist
+  </div>
+  <h1 class="hero-name"><strong>Chetan</strong> Pokhrel</h1>
+  <div class="hero-body">
+    <p class="hero-desc">Hands-on IT professional with experience spanning AWS datacenters, enterprise desktop rollouts, and K&#8211;12 field services. I focus on solving real problems cleanly — whether that means replacing a server component under SLA, imaging 40 devices before 8am, or building the documentation so the next person doesn't have to figure it out from scratch.</p>
+    <div class="hero-info">
+      <div class="info-row">
+        <span class="info-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Location
+        </span>
+        <span class="info-val">Columbus, OH</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Availability
+        </span>
+        <span class="info-val">Immediately</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+          Work Type
+        </span>
+        <span class="info-val">On-site &middot; Remote</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Languages
+        </span>
+        <span class="info-val">English &middot; Nepali &middot; Hindi</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="skills-bar">
+  <div class="skills-bar-inner">
+    <div class="skills-bar-label">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      Core Skills
+    </div>
+    <div class="skills-list">
+      <span class="skill-pill">Desktop &amp; End-User Support</span>
+      <span class="skill-pill">Windows &amp; Linux Troubleshooting</span>
+      <span class="skill-pill">Hardware Repair &amp; Imaging</span>
+      <span class="skill-pill">Active Directory / Azure AD</span>
+      <span class="skill-pill">Networking — DHCP, DNS, IPv4</span>
+      <span class="skill-pill">Microsoft 365</span>
+      <span class="skill-pill">AWS Environments</span>
+      <span class="skill-pill">PXE Deployment</span>
+      <span class="skill-pill">TeamDynamix &middot; ServiceNow &middot; Zendesk</span>
+      <span class="skill-pill">Peripheral &amp; Printer Support</span>
+      <span class="skill-pill">SOP &amp; Documentation</span>
+      <span class="skill-pill">PowerShell</span>
+      <span class="skill-pill">Bash Scripting</span>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<div id="projects" class="section-wrap">
+  <div class="section-label">
+    <span class="section-num">01</span>
+    <span class="section-title">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+      Projects
+    </span>
+  </div>
+
+  <div class="featured-project">
+    <div class="featured-header">
+      <div>
+        <div class="featured-title">Small Business Network &amp; Help Desk Simulation Lab</div>
+        <div class="featured-sub">Columbus State Community College — Capstone Project, Spring 2025</div>
+      </div>
+      <div class="featured-badge">Featured</div>
+    </div>
+
+    <div class="featured-body">
+      <div class="featured-desc">
+        <p>For my capstone at Columbus State, I designed and built a fully simulated small business IT environment from scratch — the kind of setup a 30 to 50 person company would actually run. The goal was to go end-to-end: infrastructure, user management, ticketing, and documentation.</p>
+        <p>Using VirtualBox, I provisioned a Windows Server 2022 domain controller handling Active Directory, DNS, DHCP, and Group Policy. I created OUs structured around departments, set up roaming profiles, and enforced GPOs for password policy, software restrictions, and mapped drives — mirroring what I had seen at AWS and AEP.</p>
+        <p>I then installed and configured osTicket as the internal help desk system, connected it to a simulated email queue, and wrote 12 SOP documents covering the most common ticket types: account lockouts, new hire provisioning, printer failures, and VPN access requests. A classmate acted as the end user and submitted tickets for two weeks — I resolved 100% within our simulated SLAs.</p>
+      </div>
+      <div class="featured-highlights">
+        <div class="highlights-label">What This Demonstrates</div>
+        <div class="highlight-item">
+          <div class="highlight-dot"></div>
+          End-to-end Active Directory design including OUs, GPOs, and user lifecycle management
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-dot"></div>
+          Ticket system setup, queue management, and SLA discipline using osTicket
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-dot"></div>
+          DHCP and DNS configuration with basic network segmentation in a virtualized environment
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-dot"></div>
+          12 SOPs written and tested against real simulated user scenarios
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-dot"></div>
+          Full project documentation submitted as a 24-page technical report
+        </div>
+      </div>
+    </div>
+
+    <div class="featured-tags">
+      <span class="f-tag">Windows Server 2022</span>
+      <span class="f-tag">Active Directory</span>
+      <span class="f-tag">Group Policy</span>
+      <span class="f-tag">DHCP / DNS</span>
+      <span class="f-tag">osTicket</span>
+      <span class="f-tag">VirtualBox</span>
+      <span class="f-tag">SOP Writing</span>
+    </div>
+  </div>
+
+  <div class="side-projects">
+    <div class="side-card">
+      <div class="side-num">02</div>
+      <div class="side-title">PowerShell Endpoint Compliance Scanner</div>
+      <p class="side-desc">Script that audits Windows machines for patch level, missing drivers, disk health, and BitLocker status — outputs a clean CSV for IT leads. Reduced manual audit time in test environments by over 80%.</p>
+      <div class="side-tags">
+        <span class="s-tag">PowerShell</span>
+        <span class="s-tag">Windows</span>
+        <span class="s-tag">Endpoint Management</span>
+      </div>
+    </div>
+    <div class="side-card">
+      <div class="side-num">03</div>
+      <div class="side-title">Linux Server Health Monitor</div>
+      <p class="side-desc">Bash script suite checking CPU load, memory, disk I/O, and services on Ubuntu — logs alerts locally and sends email notifications via sendmail. Built from repetitive diagnostic patterns at AWS.</p>
+      <div class="side-tags">
+        <span class="s-tag">Bash</span>
+        <span class="s-tag">Linux</span>
+        <span class="s-tag">Monitoring</span>
+      </div>
+    </div>
+    <div class="side-card">
+      <div class="side-num">04</div>
+      <div class="side-title">Chromebook Repair Tracker</div>
+      <p class="side-desc">Google Sheets system built during Columbus City Schools to log serial numbers, repair type, parts, and status in real time — giving coordinators device visibility with no dedicated software cost.</p>
+      <div class="side-tags">
+        <span class="s-tag">Google Sheets</span>
+        <span class="s-tag">Asset Tracking</span>
+        <span class="s-tag">Field Services</span>
+      </div>
+    </div>
+    <div class="side-card">
+      <div class="side-num">05</div>
+      <div class="side-title">IT Onboarding Runbook</div>
+      <p class="side-desc">A role-agnostic onboarding checklist covering AD provisioning, M365 setup, VPN access, hardware setup, and first-day walkthrough steps — written so HR coordinators could run it independently without IT present.</p>
+      <div class="side-tags">
+        <span class="s-tag">M365</span>
+        <span class="s-tag">Process Design</span>
+        <span class="s-tag">Documentation</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<div id="experience" class="section-wrap border-top">
+  <div class="section-label">
+    <span class="section-num">02</span>
+    <span class="section-title">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+      Experience
+    </span>
+  </div>
+
+  <div class="exp-list">
+
+    <div class="exp-row">
+      <div>
+        <div class="exp-company">Columbus City Schools</div>
+        <div class="exp-loc">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Columbus, OH
+        </div>
+        <div class="exp-date">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          2025 — Present
+        </div>
+      </div>
+      <div>
+        <div class="exp-role">Field Technician (Contract)</div>
+        <ul class="exp-points">
+          <li>Diagnosed and repaired student and staff Chromebooks including screens, batteries, keyboards, and OS recovery, ensuring compliance with district enrollment standards.</li>
+          <li>Installed and configured Smartboards, projectors, and classroom displays; resolved connectivity issues between displays and teacher workstations.</li>
+          <li>Managed network printer support including driver conflicts, queue errors, and hardware failures across multiple buildings.</li>
+          <li>Logged and resolved service tickets in TeamDynamix with thorough documentation of fixes and asset usage.</li>
+          <li>Reimaged laptops and desktops via PXE deployment and provisioned systems with approved software and security updates.</li>
+          <li>Performed DHCP and DNS validation, switch port verification, and cable tracing for basic network troubleshooting.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-row">
+      <div>
+        <div class="exp-company">AEP Ohio</div>
+        <div class="exp-loc">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Columbus, OH
+        </div>
+        <div class="exp-date">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          2025
+        </div>
+      </div>
+      <div>
+        <div class="exp-role">Desktop Support (Contract)</div>
+        <ul class="exp-points">
+          <li>Deployed and configured workstations, docking stations, and peripherals for enterprise users during a large-scale hardware rollout.</li>
+          <li>Supported imaging and software installations while validating performance and security compliance.</li>
+          <li>Troubleshot hardware, driver, and connectivity issues under tight project timelines.</li>
+          <li>Coordinated with IT teams to track assets and maintain deployment documentation.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-row">
+      <div>
+        <div class="exp-company">Amazon Web Services</div>
+        <div class="exp-loc">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          New Albany, OH
+        </div>
+        <div class="exp-date">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          2023 — 2024
+        </div>
+      </div>
+      <div>
+        <div class="exp-role">IT Support Specialist</div>
+        <ul class="exp-points">
+          <li>Performed diagnostics and hardware replacement on AWS datacenter servers to maintain uptime at scale.</li>
+          <li>Troubleshot Windows and Linux systems addressing storage, network, and OS-level failures.</li>
+          <li>Resolved 50+ tickets weekly while documenting root causes and building repeatable solution guides.</li>
+          <li>Assisted with firewall configuration, access controls, and patch verification under AWS security standards.</li>
+          <li>Collaborated with engineers to improve monitoring workflows and refine internal SOPs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-row">
+      <div>
+        <div class="exp-company">LK Grocery</div>
+        <div class="exp-loc">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Columbus, OH
+        </div>
+        <div class="exp-date">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          2021 — 2023
+        </div>
+      </div>
+      <div>
+        <div class="exp-role">Technical Support Specialist</div>
+        <ul class="exp-points">
+          <li>Maintained store network, Wi-Fi, POS systems, and security cameras for uninterrupted retail operations.</li>
+          <li>Provided onsite and remote IT support for staff across all skill levels.</li>
+          <li>Implemented a basic inventory digitization system and managed the store website.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-row">
+      <div>
+        <div class="exp-company">Bhutanese Community of Columbus</div>
+        <div class="exp-loc">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Columbus, OH
+        </div>
+        <div class="exp-date">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          2021 — 2022
+        </div>
+      </div>
+      <div>
+        <div class="exp-role">IT Consultant</div>
+        <ul class="exp-points">
+          <li>Supported office computers, printers, and network equipment for a community nonprofit.</li>
+          <li>Assisted users with device troubleshooting and software installation.</li>
+          <li>Deployed Google Workspace for shared cloud storage and team collaboration.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<div id="education" class="section-wrap border-top">
+  <div class="section-label">
+    <span class="section-num">03</span>
+    <span class="section-title">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      Education
+    </span>
+  </div>
+
+  <div class="edu-card">
+    <div class="edu-left">
+      <div class="edu-badge">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        Associate Degree
+      </div>
+      <div class="edu-school">Columbus State Community College</div>
+      <div class="edu-degree">Associate of Applied Science in Computer Science</div>
+      <div class="edu-date">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Completed May 2026 &middot; Continuing toward Bachelor's by 2027
+      </div>
+    </div>
+    <div class="edu-right">
+      <p class="edu-note">Coursework covering networking fundamentals, systems administration, hardware troubleshooting, and programming — applied directly across roles at AWS, AEP Ohio, and Columbus City Schools. Completed the degree while working full-time contract positions throughout, and continuing education toward a Bachelor's degree in the same field.</p>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section-wrap border-top">
+  <div class="section-label">
+    <span class="section-num">04</span>
+    <span class="section-title">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Contact
+    </span>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-left">
+      <div class="contact-headline">Open to new opportunities.</div>
+      <p class="contact-sub">Available for full-time and contract IT support roles in Columbus and remotely. Fast to onboard, self-directed, and comfortable in both structured enterprise and fast-moving field environments.</p>
+    </div>
+    <div class="contact-right">
+      <div class="c-row">
+        <span class="c-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email
+        </span>
+        <span class="c-val"><a href="mailto:Chetanpkhrel@gmail.com">Chetanpkhrel@gmail.com</a></span>
+      </div>
+      <div class="c-row">
+        <span class="c-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 13-8 13s-8-7-8-13a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Location
+        </span>
+        <span class="c-val">Columbus, OH</span>
+      </div>
+      <div class="c-row">
+        <span class="c-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+          Work Authorization
+        </span>
+        <span class="c-val">Eligible to work in the United States</span>
+      </div>
+      <div class="c-row">
+        <span class="c-label">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Languages
+        </span>
+        <span class="c-val">English &middot; Nepali &middot; Hindi</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Chetan Pokhrel &mdash; IT Support Specialist</p>
+  <p>Columbus, OH &middot; 2026</p>
+</footer>
+
+</body>
+</html>
